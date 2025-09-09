@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - HealthAccess</title>
+  <link href="css/tailwind.css" rel="stylesheet">
+</head>
+<body class="bg-white min-h-screen">
+  <header class="bg-blue-700 text-white p-4 text-xl font-bold">HealthAccess Dashboard</header>
+  <main class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <!-- Prescription Scanner -->
+    <section class="bg-blue-50 p-4 rounded shadow">
+      <h2 class="text-xl font-bold mb-2">Scan Prescription</h2>
+      <video id="camera" class="w-full rounded" autoplay></video>
+      <button onclick="startScan()" class="mt-2 bg-blue-600 text-white px-4 py-2 rounded">Scan Now</button>
+      <div id="scan-result" class="mt-2 text-green-700"></div>
+    </section>
+
+    <!-- Alarm/Calendar -->
+    <section class="bg-green-50 p-4 rounded shadow">
+      <h2 class="text-xl font-bold mb-2">Medicine Alarms & Calendar</h2>
+      <input type="datetime-local" id="alarm-time" class="border px-2 py-1 rounded">
+      <button onclick="setAlarm()" class="mt-2 bg-green-600 text-white px-4 py-2 rounded">Set Alarm</button>
+      <div id="alarm-status" class="mt-2 text-green-700"></div>
+      <div class="mt-4">
+        <label class="font-medium mb-1 block">Medicine History</label>
+        <ul id="history-list" class="list-disc ml-5"></ul>
+      </div>
+    </section>
+
+    <!-- Accessibility Features -->
+    <section class="bg-yellow-50 p-4 rounded shadow col-span-1 md:col-span-2">
+      <h2 class="text-xl font-bold mb-2">Accessibility Tools</h2>
+      <button onclick="startBrailleToVibration()" class="bg-yellow-700 text-white px-4 py-2 rounded mr-2">Braille to Vibration</button>
+      <button onclick="startSignToSpeech()" class="bg-pink-600 text-white px-4 py-2 rounded mr-2">Sign Language to Speech</button>
+      <button onclick="startObjectRecognition()" class="bg-purple-700 text-white px-4 py-2 rounded">Object Recognition</button>
+      <div id="accessibility-output" class="mt-4 text-gray-800"></div>
+    </section>
+  </main>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

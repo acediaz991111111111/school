@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - HealthAccess</title>
+  <link href="css/tailwind.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+  <form class="bg-white p-8 rounded-lg shadow-lg max-w-md w-full" id="login-form" autocomplete="off">
+    <h2 class="text-2xl font-bold mb-6 text-center">Log In</h2>
+    <div class="mb-4">
+      <label class="block font-medium mb-1">Email</label>
+      <input type="email" name="email" class="w-full border px-3 py-2 rounded" required>
+    </div>
+    <div class="mb-4">
+      <label class="block font-medium mb-1">Password</label>
+      <input type="password" name="password" class="w-full border px-3 py-2 rounded" required>
+    </div>
+    <button type="submit" class="w-full bg-green-600 text-white py-2 rounded hover:bg-green-700">Login</button>
+    <div id="login-message" class="mt-4 text-center text-red-600"></div>
+  </form>
+  <script src="js/login.js"></script>
+</body>
+</html>
